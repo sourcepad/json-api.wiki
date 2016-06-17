@@ -25,3 +25,8 @@ The `page` query parameter is reserved for pagination. Servers and clients **
 > Note: The example query parameters above use unencoded `[` and `]` characters simply for readability. In practice, these characters must be percent-encoded, per the requirements [in RFC 3986](http://tools.ietf.org/html/rfc3986#section-3.4).
 
 > Note: This section applies to any endpoint that responds with a resource collection as primary data, regardless of the request type.
+
+---
+**Source(s):**
+- http://jsonapi.org/format/#fetching-pagination
+- http://jsonapi.org/examples/#pagination
